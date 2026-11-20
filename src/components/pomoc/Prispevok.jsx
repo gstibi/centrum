@@ -24,7 +24,7 @@ const Prispevok = () => (
         <Typography variant="body1">
           Prípadne použite tento
           <span>
-            <MaterialLink href="https://payme.sk/?V=1&IBAN=SK5211000000002943045043&AM=50&CC=EUR&MSG=stavba" target="blank">
+            <MaterialLink href="https://payme.sk/2/p/PME?IBAN=SK5211000000002943045043&AM=100&CC=EUR&CN=Pastora%C4%8Dn%C3%A9+Centrum+Anny+Koles%C3%A1rovej" target="blank">
               <Typography component="span"> payme link s predvyplnenými údajmi </Typography>
             </MaterialLink>
           </span>

@@ -6,7 +6,7 @@ import Steps from '../components/preco/Steps';
 
 const Preco = () => (
   <Box id="preco">
-    <NazovSekcie nazov="Prečo staviame centrum" />
+    <NazovSekcie nazov="Centrum je dokončené" />
     <PopisPreco />
     <Steps />
   </Box>

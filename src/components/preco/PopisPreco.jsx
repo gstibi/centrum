@@ -5,16 +5,27 @@ const PopisPreco = () => (
   <Grid container spacing={10}>
     <Grid item xs={12} sm={6}>
       <Typography variant="body1">
-        Pastoračné centrum Anny Kolesárovej – DOMČEK sa nachádza v rodisku
-        blahoslavenej Anky Kolesárovej vo Vysokej nad Uhom. Malá obec na
-        východnom Slovensku, v okrese Michalovce, sa po Ankinom blahorečení v
-        roku 2018 stala vyhľadávaným pútnickým miestom. Pôvodný Domček je už
-        príliš malý, preto sme sa rozhodli postaviť úplne nové CENTRUM PRE
-        MLÁDEŽ, ktoré naplní aktuálne potreby prijímania väčšieho množstva
-        pútnikov a duchovné aktivity spoločenstiev. Stavbu bude tvoriť jedna
-        dvojpodlažná a jedna jednopodlažná budova a stáť bude hneď vedľa
-        pôvodného Domčeka. Jej súčasťou bude spoločenská miestnosť s kapacitou
-        240 ľudí.
+        Pastoračné centrum, ktoré už roky dýcha príbehom blahoslavenej Anny Kolesárovej,
+        je obohatené o nový priestor – otvorený, svetlý a pripravený privítať každého pútnika.
+        <br />
+        <br />
+        Nové priestory Centra pre mládež, ktoré dokážu prijať až 240 ľudí,
+        otvárajú dvere väčším skupinám mladých i všetkým, ktorí túžia
+        po chvíli duchovného odpočinku a načerpania z tohto prameňa milosti.
+        Výstavbu centra podporili dobrodinci a dobrovoľníci; dielo, na ktorom sa zjednotili
+        mnohé ruky a srdcia, si dosiaľ vyžiadalo približne sedemsto päťdesiat tisíc eur.
+        Okrem sály sa v Centre nachádzajú chýbajúce hygienické zariadenia a ďalšie priestory
+        pre pútnikov a dobrovoľníkov. A my ďalej pokračujeme s dokončovacími prácami
+        v exteriéri - vytvorenie parkoviska a terasy, ktorá bude prepájať Centrum s nádvorím radosti
+        a Záhradou kráľovnej pokoja.
+        <br />
+        <br />
+        Myšlienka nového centra vyrástla z potreby – že Domček
+        už nedokázal kapacitne obsiahnuť všetkých, ktorí prichádzajú načerpať.
+        Tešíme sa, že sa nám podarilo splniť tento sen a rozšíriť naše zázemie pre pútnikov.
+        „Kým človek sníva sám, sen zostáva iba snom. Ak však snívajú viacerí spolu,
+        je to začiatok novej
+        skutočnosti. V jednote je obrovská sila,“ pripomenul otec Pavol Hudák.
       </Typography>
     </Grid>
     <Grid item xs={12} sm={6}>

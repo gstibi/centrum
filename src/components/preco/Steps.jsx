@@ -8,9 +8,9 @@ import React from 'react';
 const steps = [
   'Príprava terénu a základov\nHrubá stavba',
   'Strecha\nUloženie okien a dverí\n',
-  'Kúrenie a rekuperácia',
-  'Zateplenie fasády',
-  '>>>',
+  'Kúrenie, rekuperácia a zateplenie fasády',
+  'Dokončenie vnútorných priestorov',
+  'Centrum je dokončené',
 ];
 
 const CustomisedConnector = styled(StepConnector)(({ theme }) => ({
@@ -38,7 +38,7 @@ const CustomisedConnector = styled(StepConnector)(({ theme }) => ({
 const Steps = () => (
   <Box sx={{ width: '100%', paddingTop: '3%' }}>
     <Stepper
-      activeStep={3}
+      activeStep={5}
       alternativeLabel
       connector={<CustomisedConnector />}
     >
