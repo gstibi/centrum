@@ -1,4 +1,4 @@
-import { Box, Typography } from '@mui/material';
+import { Box, Typography, Link } from '@mui/material';
 import React from 'react';
 import NazovSekcie from '../components/NazovSekcie';
 
@@ -19,6 +19,15 @@ const Podporili = () => (
       Ing. Roman Kormucik Geodézia, Maria Soltés Chocolaterie Vysoká nad Uhom,
       U blonďáka Vysoká nad Uhom, Ján Kováč výtvarník Sobrance,
       Kavent s.r.o. Záborské a mnohým bohuznámycm dobrodincom.
+
+      <p>
+        Výstavba centra pre mládež je „Realizovaná s finančnou podporou
+        predsedu vlády Slovenskej republiky“.
+        {' '}
+        <span>
+          <Link href="https://drive.google.com/file/d/1i8yhAGowzf96Rr_CtZfvp548vt_wMQiX/view?usp=sharing" target="_blank">Zmluva o dielo.</Link>
+        </span>
+      </p>
     </Typography>
   </Box>
 );
