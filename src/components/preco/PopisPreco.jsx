@@ -32,7 +32,7 @@ const PopisPreco = () => (
       <iframe
         width="100%"
         height="305"
-        src="https://www.youtube.com/embed/videoseries?list=PLMLfUrq3La3EMgAvquNie76S6ujCpNrMJ"
+        src="https://www.youtube.com/embed/PFJDyCsnKZg?si=CD-vtjNL50--T-3v"
         title="YouTube video player"
         frameBorder="0"
         allowFullScreen
